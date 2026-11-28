@@ -1,8 +1,8 @@
 class UrProled < Formula
   desc "Adds touch to your Mac for the LG Smart Monitor Swing touchscreen"
   homepage "https://github.com/thetreetk/UR-PROLED"
-  url "https://github.com/thetreetk/UR-PROLED/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "367b8c13b83482034278c05664a75ddb30b0d7bbd11440b1a5bd39023bf5785c"
+  url "https://github.com/thetreetk/UR-PROLED/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "bb5d18a5f2aa821782c934d8b521ef0d341ee31abf127cd152597109722536aa"
   license "MIT"
 
   depends_on :macos
@@ -35,6 +35,6 @@ class UrProled < Formula
   end
 
   test do
-    assert_match "target:", shell_output("#{bin}/ur-proled --list")
+    assert_match "ur-proled #{version}", shell_output("#{bin}/ur-proled --version")
   end
 end
