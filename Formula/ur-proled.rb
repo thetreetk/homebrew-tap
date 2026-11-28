@@ -1,8 +1,8 @@
 class UrProled < Formula
   desc "Adds touch to your Mac for the LG Smart Monitor Swing touchscreen"
   homepage "https://github.com/thetreetk/UR-PROLED"
-  url "https://github.com/thetreetk/UR-PROLED/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "bb5d18a5f2aa821782c934d8b521ef0d341ee31abf127cd152597109722536aa"
+  url "https://github.com/thetreetk/UR-PROLED/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "829fea5ca431834d7d743c7a30c26ab2d2f4977411df1f6fec78d1b953c4dc36"
   license "MIT"
 
   depends_on :macos
@@ -31,6 +31,9 @@ class UrProled < Formula
         brew services restart ur-proled
 
       macOS asks for these permissions again after each upgrade.
+
+      Change gestures and shortcuts any time (saving applies it straight away):
+        ur-proled --settings
     EOS
   end
 
