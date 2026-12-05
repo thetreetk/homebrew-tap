@@ -5,6 +5,11 @@ class UrProled < Formula
   sha256 "9f6483aa939710190e11bb4bd4afbb5836067e34d81b1d432093de451b3b0a37"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/thetreetk/UR-PROLED/releases/download/v1.2.1"
+    sha256 cellar: :any_skip_relocation, all: "4c7dd6e1cd954f3b5d4ec3cb2d254b5a8f000f8fcea17c62902cba85dcef5e53"
+  end
+
   depends_on macos: :ventura
 
   def install
