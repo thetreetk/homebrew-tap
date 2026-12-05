@@ -1,16 +1,14 @@
 class UrProled < Formula
   desc "Adds touch to your Mac for the LG Smart Monitor Swing touchscreen"
   homepage "https://github.com/thetreetk/UR-PROLED"
-  url "https://github.com/thetreetk/UR-PROLED/archive/refs/tags/v1.2.1.tar.gz"
-  sha256 "1b93e2c5fc36cd889733f99626d78232df8eb61c022a4fe83361130da7b42b0f"
+  url "https://github.com/thetreetk/UR-PROLED/releases/download/v1.2.1/ur-proled-1.2.1-macos.tar.gz"
+  sha256 "9f6483aa939710190e11bb4bd4afbb5836067e34d81b1d432093de451b3b0a37"
   license "MIT"
 
-  depends_on :macos
-  uses_from_macos "swift" => :build
+  depends_on macos: :ventura
 
   def install
-    system "swift", "build", "--disable-sandbox", "-c", "release"
-    bin.install ".build/release/ur-proled"
+    bin.install "ur-proled"
   end
 
   service do
