@@ -9,7 +9,8 @@ class Cardsweep < Formula
   depends_on macos: :ventura
 
   def install
-    prefix.install "CardSweep.app"
+    # The tarball holds one folder, CardSweep.app, so Homebrew unpacks straight into it (Contents/ is here).
+    (prefix/"CardSweep.app").install Dir["*"]
     bin.install_symlink prefix/"CardSweep.app/Contents/MacOS/cardsweep"
   end
 
