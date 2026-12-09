@@ -1,8 +1,8 @@
 class Cardsweep < Formula
   desc "Menu bar app that removes macOS hidden files from an SD card, then ejects it"
   homepage "https://github.com/thetreetk/cardsweep"
-  url "https://github.com/thetreetk/cardsweep/releases/download/v1.1.0/cardsweep-1.1.0-macos.tar.gz"
-  sha256 "d278d785dd4e50d898f1b49d8ac5e018e88ec2bfe123182821730d836eaf28c7"
+  url "https://github.com/thetreetk/cardsweep/releases/download/v1.1.1/cardsweep-1.1.1-macos.tar.gz"
+  sha256 "81cae5e227a49612e8c5f621d5e23e1a904ca64756f7bb5d1239f66202568bde"
   license "MIT"
 
   depends_on arch: :arm64
